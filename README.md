@@ -1,5 +1,7 @@
 # **Claude Code & GPT 账号订阅指南**
 
+# 这里可直接通过三方充值gpt，claude等会员。https://ai-melody.shop/cat/12
+
 Claude Code 账号订阅指南
 
 一、VPN配置（如已有VPN可跳过）
